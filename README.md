@@ -87,10 +87,3 @@ Bunlar derleme sırasında yeniden oluşuyor.
 
 CCS projeleri TivaWare'in `C:\ti\TivaWare_C_Series-2.2.0.295` klasöründe kurulu olduğunu varsayar.
 
----
-
-## Not
-
-Projeler çalışırken çekilmiş fotoğraf eklenemedi.
-LCD modülü sonradan arızalandığı için yeniden çalıştırıp görüntü alınamadı.
-Bunun yerine her projede bağlantılar ve ekranda ne göründüğü tablolarla anlatıldı.
